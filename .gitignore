@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# ODive runtime output
+odive_reports/
+
+# compiled binary
+ODive
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store

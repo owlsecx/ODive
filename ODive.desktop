@@ -1,0 +1,14 @@
+#!/usr/bin/env xdg-open
+
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=ODive
+GenericName=LFI / RFI / Path Traversal Scanner
+Comment=LFI / RFI / Path Traversal Scanner — encodings, wrappers, multi-param & offline sandbox
+Exec=ODive
+Icon=/usr/share/icons/Owl.png
+Terminal=true
+Categories=OWeb;
+Keywords=ODive;owlsec;lfi;rfi;traversal;web;
+StartupNotify=true
