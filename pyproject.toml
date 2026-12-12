@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "odive"
-version = "2.0"
+version = "1.0"
 description = "LFI / RFI / Path Traversal scanner — encodings, PHP wrappers, log poisoning, confidence scoring, multi-param & offline sandbox"
 readme = "README.md"
 requires-python = ">=3.8"

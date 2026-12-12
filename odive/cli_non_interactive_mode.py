@@ -20,7 +20,7 @@ from .scan_core import launch_scan
 
 
 def _cli():
-    """Non-interactive CLI (v2.0)."""
+    """Non-interactive CLI."""
     ap = argparse.ArgumentParser(
         prog="ODive",
         description=f"{TOOL} {VERSION} — LFI / RFI / Path Traversal Scanner",

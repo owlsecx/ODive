@@ -5,7 +5,7 @@ from pathlib import Path
 TOOL        = "ODive"
 
 
-VERSION     = "v2.0"
+VERSION     = "v1.0"
 
 
 DEV         = "khaled.s.haddad"

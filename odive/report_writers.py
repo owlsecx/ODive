@@ -135,7 +135,7 @@ def _save_report(url, param, method, findings,
 
 
 def _save_report_extra(url, param, method, findings, elapsed, ts):
-    """CSV + HTML exports (v2.0)."""
+    """CSV + HTML exports."""
     REPORT_DIR.mkdir(exist_ok=True)
     stamp = datetime.now().strftime("%Y%m%d_%H%M%S")
     # CSV
